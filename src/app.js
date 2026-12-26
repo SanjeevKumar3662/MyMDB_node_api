@@ -29,7 +29,7 @@ app.use(
       "http://localhost:5173",
       `https://sanjeevsmdb.vercel.app`,
       "https://mdb.sanjeevkumar.site",
-      "http://www.skruntime.site/",
+      "http://www.skruntime.site",
     ],
     optionsSuccessStatus: 200,
     credentials: true,
